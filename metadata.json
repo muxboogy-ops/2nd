@@ -1,0 +1,8 @@
+{
+  "name": "Remix Boogie Replay (Built by Boogie)",
+  "description": "Synchronized dual-timeframe historical candle replay and paper-trading terminal with zero future-candle leakage, Smart Money Concepts, drawing tools, and CSV import.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
